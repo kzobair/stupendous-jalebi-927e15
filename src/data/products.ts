@@ -14,7 +14,7 @@ const products: Array<Product> = [
     id: 1,
     name: 'Premium Fancy & Casual Button-Down Shirts',
     category: 'shirts',
-    image: '/assets/optimized/Gemini_Generated_Image_e29ob6e29ob6e29o.jpg',
+    image: '/assets/optimized/Gemini_Generated_Image_w7w0zdw7w0zdw7w0.jpg',
     description: 'Expertly tailored woven casual and fancy shirts. Crafted with high-precision stitching (18-20 stitches per inch), premium double-fused collars, and premium cuff construction. Designed for global retail markets under strict quality assurance.',
     shortDescription: 'High-end woven shirts with pristine double-fused collars.',
     capacity: '80,000 pcs/month',
@@ -23,10 +23,10 @@ const products: Array<Product> = [
   {
     id: 2,
     name: 'Heavy-Duty washed Denim Shirts',
-    category: 'jackets',
-    image: '/assets/optimized/Gemini_Generated_Image_w7w0zdw7w0zdw7w0.jpg',
-    description: 'Rugged yet refined denim jackets built with double-needle chain stitching, heavy-duty metal buttons, and customized wash treatments (enzyme wash, stone wash, bleaching). Fully compliant with global physical stretch and pull tests.',
-    shortDescription: 'Heavy-duty stone-washed denim jackets with authentic metal buttons.',
+    category: 'shirts',
+    image: '/assets/optimized/Gemini_Generated_Image_e29ob6e29ob6e29o.jpg',
+    description: 'Rugged yet refined denim shirts built with double-needle chain stitching, heavy-duty metal buttons, and customized wash treatments (enzyme wash, stone wash, bleaching). Fully compliant with global physical stretch and pull tests.',
+    shortDescription: 'Heavy-duty stone-washed denim shirts with authentic metal buttons.',
     capacity: '40,000 pcs/month',
     materials: '12oz to 14.5oz Ring Denim, Organic Cotton Denim'
   },
